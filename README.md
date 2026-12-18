@@ -27,6 +27,17 @@ Modeled Subsystems & Physics
 	• Bossung curve generation to evaluate Critical Dimension (CD) stability and Depth of Focus (DOF) across laser dose variations.
 	• Side-by-side comparison of NXE (0.33 NA) and EXE:5000 (0.55 High-NA) anamorphic optics (4×/8× magnification with central obscuration) resolving 2 nm node features (CD = 8 nm, pitch = 16 nm).
 
+### Simulation Results
+
+#### 1. Interactive EUV Dashboard & OPC
+![Interactive Dashboard](assets/dashboard.png)
+
+#### 2. Bossung Plot & Process Window (DOF)
+![Bossung Plot](assets/bossung.png)
+
+#### 3. NXE (0.33 NA) vs. EXE:5000 (0.55 High-NA)
+![High-NA Comparison](assets/high_na.png)
+
 Quick Start
 
 
@@ -75,6 +86,17 @@ Key Simulation Takeaways
 5. Анализ окна процесса (Bossung Plot) и High-NA (EXE:5000):
 	• Построение кривых Боссунга для определения глубины фокуса (DOF) при колебаниях мощности лазера.
 	• Сравнение классического сканера NXE (0.33 NA) и новейшего EXE:5000 (0.55 High-NA) с анаморфным зрачком (4×/8×) и центральным затенением на структурах техпроцесса 2 нм (CD = 8 нм, шаг = 16 нм).
+
+### Результаты симуляции
+
+#### 1. Интерактивный дашборд и коррекция OPC
+![Интерактивный дашборд](assets/dashboard.png)
+
+#### 2. Кривые Боссунга и окно процесса (DOF)
+![Кривые Боссунга](assets/bossung.png)
+
+#### 3. Сравнение NXE (0.33 NA) и EXE:5000 (0.55 High-NA)
+![Сравнение High-NA](assets/high_na.png)
 
 Быстрый старт
 
