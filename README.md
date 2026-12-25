@@ -44,7 +44,7 @@ Quick Start
 1. Clone the repository & install dependencies
 
 bash
-git clone https://github.com/psewdik-zxc/asml-euv-simulator
+git clone https://github.com/psewdik-dev/asml-euv-simulator
 cd asml-euv-simulator
 pip install -r requirements.txt
 
@@ -104,7 +104,7 @@ Key Simulation Takeaways
 1. Клонирование и установка зависимостей
 
 bash
-git clone https://github.com/psewdik-zxc/asml-euv-simulator
+git clone https://github.com/psewdik-dev/asml-euv-simulator
 cd asml-euv-simulator
 pip install -r requirements.txt
 
